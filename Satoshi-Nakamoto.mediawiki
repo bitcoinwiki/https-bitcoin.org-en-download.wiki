@@ -1,0 +1,23 @@
+                                                               <!--.
+                                                              /  .  \
+                                                             |\_/|   |
+                                                             |   |  /|
+  .----------------------------------------------------------------' |
+ /  .-.      Please do not edit this template without discussion     |
+|  /   \     first as this is a VERY complex template and may be     |
+| |\_.  |                a fairly high-traffic one.                  |
+|\|  | /|                                                            |
+| `---' |     If you want to edit the contents of a navbox, and      |
+|       |       not the code for rendering it, please see the        |
+|       |            documentation visible on this page.            /
+|       |----------------------------------------------------------'
+\       |
+ \     /
+  `--->
+{{#switch:{{{border|{{{1|}}}}}}|subgroup|child=</div>|none=|#default=<table cellspacing="0" <!--
+ -->class="navbox" style="border-spacing:0;{{{bodystyle|}}};{{{style|}}}"><tr><td style="padding:2px;">}}<!--
+
+--><table cellspacing="0" class="nowraplinks {{{bodyclass|}}} {{#if:{{{title|}}}|{{#switch:{{{state|}}}|<!--
+ -->plain|off=|#default=collapsible {{#if:{{{state|}}}|{{{state}}}|autocollapse}}}}}} {{#switch:{{{border|{{{1|}}}}}}|<!--
+ -->subgroup|child|none=navbox-subgroup" style="border-spacing:0;{{{bodystyle|}}};{{{style|}}}|<!--
+ -->#default=navbox-inner" style="border-spacing:0;background:transparent;color:inherit}};{{{innerstyle|}}};"><!--
