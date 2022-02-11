@@ -1,0 +1,1 @@
+[Quick access](https://academy.binance.com/en/start-here)
